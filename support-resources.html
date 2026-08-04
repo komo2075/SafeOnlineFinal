@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Resources | TVO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="adult-page">
+
+<header class="site-header">
+  <a href="parents.html" aria-label="TVO parent home">
+    <img class="logo tvo" src="assets/logos/tvo.png" alt="TVO">
+  </a>
+  <div class="header-actions">
+    <a class="home-link" href="index.html" aria-label="Website home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11.5 12 3l9 8.5"></path>
+        <path d="M5.5 10.5V21h13V10.5"></path>
+        <path d="M9.5 21v-6h5v6"></path>
+      </svg>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Parent menu">
+  <a href="parents.html">Cyberbullying</a>
+  <a href="what-is-cyberbullying.html">What is cyberbullying?</a>
+  <a href="warning-signs.html">Warning signs</a>
+  <a href="how-to-respond.html">How to respond</a>
+  <a href="support-resources.html">Support resources</a>
+  <a href="kids.html">Young person section</a>
+</nav>
+
+
+<main>
+  <div class="page-shell">
+    <a class="back-link" href="parents.html">← Back to parent home</a>
+    <h1>Support Resources</h1>
+    <p>Find trusted Canadian organizations and services for families dealing with cyberbullying.</p>
+
+    <section aria-label="Support resources">
+      <article class="accordion-item">
+        <button class="accordion-heading" aria-expanded="false">
+          <strong>Kids Help Phone</strong><span class="plus">+</span>
+        </button>
+        <div class="accordion-content">
+          <p>Kids Help Phone offers confidential support for young people across Canada by phone, text, and online services.</p>
+          <p><strong>Call 1-800-668-6868</strong><br><strong>Text CONNECT to 686868</strong></p>
+          <a class="resource-link" href="https://kidshelpphone.ca/" target="_blank" rel="noopener">Visit Kids Help Phone</a>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-heading" aria-expanded="false">
+          <strong>BullyingCanada</strong><span class="plus">+</span>
+        </button>
+        <div class="accordion-content">
+          <p>BullyingCanada provides information and support for young people, families, and educators affected by bullying.</p>
+          <a class="resource-link" href="https://www.bullyingcanada.ca/" target="_blank" rel="noopener">Visit BullyingCanada</a>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-heading" aria-expanded="false">
+          <strong>Government of Canada</strong><span class="plus">+</span>
+        </button>
+        <div class="accordion-content">
+          <p>Find information about cyberbullying, prevention, reporting, and support.</p>
+          <a class="resource-link" href="https://www.canada.ca/en/public-safety-canada/campaigns/cyberbullying.html" target="_blank" rel="noopener">View Government Resources</a>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-heading" aria-expanded="false">
+          <strong>NeedHelpNow.ca</strong><span class="plus">+</span>
+        </button>
+        <div class="accordion-content">
+          <p>NeedHelpNow.ca provides practical steps for young people dealing with the non-consensual sharing of sexual images.</p>
+          <a class="resource-link" href="https://needhelpnow.ca/" target="_blank" rel="noopener">Visit NeedHelpNow.ca</a>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-heading" aria-expanded="false">
+          <strong>Cybertip.ca</strong><span class="plus">+</span>
+        </button>
+        <div class="accordion-content">
+          <p>Cybertip.ca is Canada’s national tipline for reporting the online sexual exploitation of children.</p>
+          <a class="resource-link" href="https://www.cybertip.ca/" target="_blank" rel="noopener">Visit Cybertip.ca</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="emergency-box">
+      <h2>Emergency Support</h2>
+      <p>If a young person is in immediate danger or has been threatened with violence, contact local emergency services. In Canada, call 911 in an emergency.</p>
+    </section>
+  </div>
+</main>
+
+
+<footer class="site-footer">
+  <img src="assets/logos/tvo-footer.png" alt="TVO. Never stop learning.">
+  <p>External support links open official Canadian resources.</p>
+</footer>
+
+<button class="accessibility-button" id="accessibilityButton" type="button" aria-label="Open accessibility settings" aria-expanded="false" aria-controls="accessibilityPanel">Aa</button>
+<section class="accessibility-panel" id="accessibilityPanel" aria-label="Accessibility settings" hidden>
+  <div class="accessibility-panel__header">
+    <h2>Accessibility</h2>
+    <button class="accessibility-close" id="accessibilityClose" type="button" aria-label="Close accessibility settings">×</button>
+  </div>
+  <div class="accessibility-control">
+    <span>Text size</span>
+    <div class="text-size-controls" role="group" aria-label="Text size">
+      <button type="button" data-text-size="small">A−</button>
+      <button type="button" data-text-size="normal">A</button>
+      <button type="button" data-text-size="large">A+</button>
+    </div>
+  </div>
+  <label class="toggle-control">
+    <span>High contrast</span>
+    <input id="contrastToggle" type="checkbox">
+  </label>
+  <label class="toggle-control">
+    <span>Reduce motion</span>
+    <input id="motionToggle" type="checkbox">
+  </label>
+  <button class="reset-accessibility" id="resetAccessibility" type="button">Reset settings</button>
+</section>
+<script src="js/script.js"></script>
+
+</body>
+</html>

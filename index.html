@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safe Online | TVO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing-page">
+<main class="landing">
+  <section class="landing-card">
+    <img class="tvo" src="assets/logos/tvo.png" alt="TVO">
+    <h1>Safe Online</h1>
+    <p>Choose the section that is right for you.</p>
+    <div class="role-grid">
+      <a class="role-card kids" href="kids.html">
+        <strong>I’m a Young Person</strong>
+        <span>Understand what happened and find support.</span>
+      </a>
+      <a class="role-card adult" href="parents.html">
+        <strong>I’m a Parent or Guardian</strong>
+        <span>Learn how to recognize and respond to cyberbullying.</span>
+      </a>
+    </div>
+    <div class="help-row">
+      <a class="primary-button" href="kids-help.html">Need Help</a>
+    </div>
+  </section>
+</main>
+
+<button class="accessibility-button" id="accessibilityButton" type="button" aria-label="Open accessibility settings" aria-expanded="false" aria-controls="accessibilityPanel">Aa</button>
+<section class="accessibility-panel" id="accessibilityPanel" aria-label="Accessibility settings" hidden>
+  <div class="accessibility-panel__header">
+    <h2>Accessibility</h2>
+    <button class="accessibility-close" id="accessibilityClose" type="button" aria-label="Close accessibility settings">×</button>
+  </div>
+  <div class="accessibility-control">
+    <span>Text size</span>
+    <div class="text-size-controls" role="group" aria-label="Text size">
+      <button type="button" data-text-size="small">A−</button>
+      <button type="button" data-text-size="normal">A</button>
+      <button type="button" data-text-size="large">A+</button>
+    </div>
+  </div>
+  <label class="toggle-control">
+    <span>High contrast</span>
+    <input id="contrastToggle" type="checkbox">
+  </label>
+  <label class="toggle-control">
+    <span>Reduce motion</span>
+    <input id="motionToggle" type="checkbox">
+  </label>
+  <button class="reset-accessibility" id="resetAccessibility" type="button">Reset settings</button>
+</section>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Is Cyberbullying? | TVO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="adult-page">
+
+<header class="site-header">
+  <a href="parents.html" aria-label="TVO parent home">
+    <img class="logo tvo" src="assets/logos/tvo.png" alt="TVO">
+  </a>
+  <div class="header-actions">
+    <a class="home-link" href="index.html" aria-label="Website home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11.5 12 3l9 8.5"></path>
+        <path d="M5.5 10.5V21h13V10.5"></path>
+        <path d="M9.5 21v-6h5v6"></path>
+      </svg>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Parent menu">
+  <a href="parents.html">Cyberbullying</a>
+  <a href="what-is-cyberbullying.html">What is cyberbullying?</a>
+  <a href="warning-signs.html">Warning signs</a>
+  <a href="how-to-respond.html">How to respond</a>
+  <a href="support-resources.html">Support resources</a>
+  <a href="kids.html">Young person section</a>
+</nav>
+
+
+<main>
+  <div class="page-shell">
+    <a class="back-link" href="parents.html">← Back to parent home</a>
+
+    <section class="content-hero">
+      <div>
+        <h1>What is Cyberbullying?</h1>
+        <p>Cyberbullying is the use of computers, smartphones, or other connected devices to embarrass, hurt, mock, threaten, or be mean to someone online.</p>
+        <p>It can happen through social media, messaging apps, online games, group chats, email, and other connected services.</p>
+      </div>
+      <img src="assets/images/teens-phones.jpg" alt="Young people using mobile phones">
+    </section>
+
+    <section class="info-slider" data-info-slider aria-label="Cyberbullying information slider">
+      <div class="slider-tabs" role="tablist" aria-label="Choose a topic">
+        <button class="slider-tab selected" id="tab-bullying" role="tab" aria-selected="true" aria-controls="panel-bullying" data-slide="0" type="button">Bullying</button>
+        <button class="slider-tab" id="tab-cyberbullying" role="tab" aria-selected="false" aria-controls="panel-cyberbullying" data-slide="1" type="button">Cyberbullying</button>
+        <button class="slider-tab" id="tab-examples" role="tab" aria-selected="false" aria-controls="panel-examples" data-slide="2" type="button">Examples</button>
+      </div>
+      <div class="slider-window">
+        <div class="slider-track">
+          <article class="slider-panel" id="panel-bullying" role="tabpanel" aria-labelledby="tab-bullying">
+            <span class="slide-number">01</span><h2>Bullying</h2>
+            <p>Bullying often happens in person and may involve repeated harmful behaviour and an imbalance of power.</p>
+            <p class="slider-note">The person being targeted may find it difficult to stop the behaviour without support.</p>
+          </article>
+          <article class="slider-panel" id="panel-cyberbullying" role="tabpanel" aria-labelledby="tab-cyberbullying" aria-hidden="true">
+            <span class="slide-number">02</span><h2>Cyberbullying</h2>
+            <p>Cyberbullying happens through connected devices. Content can be shared quickly, remain visible, and reach a large audience.</p>
+            <p class="slider-note">It can continue outside school hours because phones, games, and social platforms are always connected.</p>
+          </article>
+          <article class="slider-panel" id="panel-examples" role="tabpanel" aria-labelledby="tab-examples" aria-hidden="true">
+            <span class="slide-number">03</span><h2>Examples</h2>
+            <p>Examples include hurtful messages, embarrassing posts or images, rumours, exclusion from group chats, and harassment in online games.</p>
+            <p class="slider-note">A single post may still cause serious harm when it is copied, shared, or repeatedly viewed.</p>
+          </article>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-arrow" data-slider-prev type="button" aria-label="Previous topic">←</button>
+        <p class="slider-status" aria-live="polite"><span data-current-slide>1</span> of 3</p>
+        <button class="slider-arrow" data-slider-next type="button" aria-label="Next topic">→</button>
+      </div>
+    </section>
+
+    <p class="source-note">Add your final MLA or APA citations here before submission.</p>
+  </div>
+</main>
+
+
+<footer class="site-footer">
+  <img src="assets/logos/tvo-footer.png" alt="TVO. Never stop learning.">
+  <p>External support links open official Canadian resources.</p>
+</footer>
+
+<button class="accessibility-button" id="accessibilityButton" type="button" aria-label="Open accessibility settings" aria-expanded="false" aria-controls="accessibilityPanel">Aa</button>
+<section class="accessibility-panel" id="accessibilityPanel" aria-label="Accessibility settings" hidden>
+  <div class="accessibility-panel__header">
+    <h2>Accessibility</h2>
+    <button class="accessibility-close" id="accessibilityClose" type="button" aria-label="Close accessibility settings">×</button>
+  </div>
+  <div class="accessibility-control">
+    <span>Text size</span>
+    <div class="text-size-controls" role="group" aria-label="Text size">
+      <button type="button" data-text-size="small">A−</button>
+      <button type="button" data-text-size="normal">A</button>
+      <button type="button" data-text-size="large">A+</button>
+    </div>
+  </div>
+  <label class="toggle-control">
+    <span>High contrast</span>
+    <input id="contrastToggle" type="checkbox">
+  </label>
+  <label class="toggle-control">
+    <span>Reduce motion</span>
+    <input id="motionToggle" type="checkbox">
+  </label>
+  <button class="reset-accessibility" id="resetAccessibility" type="button">Reset settings</button>
+</section>
+<script src="js/script.js"></script>
+
+</body>
+</html>

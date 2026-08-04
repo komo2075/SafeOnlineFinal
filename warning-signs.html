@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warning Signs | TVO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="adult-page">
+
+<header class="site-header">
+  <a href="parents.html" aria-label="TVO parent home">
+    <img class="logo tvo" src="assets/logos/tvo.png" alt="TVO">
+  </a>
+  <div class="header-actions">
+    <a class="home-link" href="index.html" aria-label="Website home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11.5 12 3l9 8.5"></path>
+        <path d="M5.5 10.5V21h13V10.5"></path>
+        <path d="M9.5 21v-6h5v6"></path>
+      </svg>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Parent menu">
+  <a href="parents.html">Cyberbullying</a>
+  <a href="what-is-cyberbullying.html">What is cyberbullying?</a>
+  <a href="warning-signs.html">Warning signs</a>
+  <a href="how-to-respond.html">How to respond</a>
+  <a href="support-resources.html">Support resources</a>
+  <a href="kids.html">Young person section</a>
+</nav>
+
+
+<main>
+  <div class="page-shell">
+    <a class="back-link" href="parents.html">← Back to parent home</a>
+    <h1>Warning Signs</h1>
+    <p>Changes in behaviour can have many causes. Look for patterns and begin with a calm conversation.</p>
+
+    <section class="sign-list reveal-list" aria-label="Warning signs">
+      <article class="sign-card reveal-card">
+        <button class="reveal-heading" type="button" aria-expanded="false"><span>Withdrawal</span><span class="plus">+</span></button>
+        <div class="reveal-content"><p>Your child may avoid friends, family activities, school, or hobbies they normally enjoy.</p><p class="reveal-tip"><strong>Try asking:</strong> “I noticed you have been quieter lately. Is anything online making you uncomfortable?”</p></div>
+      </article>
+      <article class="sign-card reveal-card">
+        <button class="reveal-heading" type="button" aria-expanded="false"><span>Mood changes</span><span class="plus">+</span></button>
+        <div class="reveal-content"><p>You may notice sudden sadness, anger, embarrassment, or irritability after being online.</p><p class="reveal-tip"><strong>Look for:</strong> repeated changes that happen after notifications, group chats, or gaming sessions.</p></div>
+      </article>
+      <article class="sign-card reveal-card">
+        <button class="reveal-heading" type="button" aria-expanded="false"><span>Avoiding devices</span><span class="plus">+</span></button>
+        <div class="reveal-content"><p>Your child may suddenly stop using a phone, game, or social platform they previously enjoyed.</p><p class="reveal-tip"><strong>Remember:</strong> avoiding a device can be a coping response, not proof that the device caused the problem.</p></div>
+      </article>
+      <article class="sign-card reveal-card">
+        <button class="reveal-heading" type="button" aria-expanded="false"><span>Anxiety</span><span class="plus">+</span></button>
+        <div class="reveal-content"><p>They may appear nervous when a notification arrives or worry about going to school.</p><p class="reveal-tip"><strong>Respond calmly:</strong> reassure them that they will not lose access to every device simply because they asked for help.</p></div>
+      </article>
+      <article class="sign-card reveal-card">
+        <button class="reveal-heading" type="button" aria-expanded="false"><span>Sleep changes</span><span class="plus">+</span></button>
+        <div class="reveal-content"><p>Stress related to online experiences can affect sleep, energy, and concentration.</p><p class="reveal-tip"><strong>Check the pattern:</strong> note when the change began and whether it is affecting school or everyday routines.</p></div>
+      </article>
+    </section>
+
+    <div class="help-row">
+      <a class="primary-button" href="how-to-respond.html">How to Respond</a>
+    </div>
+  </div>
+</main>
+
+
+<footer class="site-footer">
+  <img src="assets/logos/tvo-footer.png" alt="TVO. Never stop learning.">
+  <p>External support links open official Canadian resources.</p>
+</footer>
+
+<button class="accessibility-button" id="accessibilityButton" type="button" aria-label="Open accessibility settings" aria-expanded="false" aria-controls="accessibilityPanel">Aa</button>
+<section class="accessibility-panel" id="accessibilityPanel" aria-label="Accessibility settings" hidden>
+  <div class="accessibility-panel__header">
+    <h2>Accessibility</h2>
+    <button class="accessibility-close" id="accessibilityClose" type="button" aria-label="Close accessibility settings">×</button>
+  </div>
+  <div class="accessibility-control">
+    <span>Text size</span>
+    <div class="text-size-controls" role="group" aria-label="Text size">
+      <button type="button" data-text-size="small">A−</button>
+      <button type="button" data-text-size="normal">A</button>
+      <button type="button" data-text-size="large">A+</button>
+    </div>
+  </div>
+  <label class="toggle-control">
+    <span>High contrast</span>
+    <input id="contrastToggle" type="checkbox">
+  </label>
+  <label class="toggle-control">
+    <span>Reduce motion</span>
+    <input id="motionToggle" type="checkbox">
+  </label>
+  <button class="reset-accessibility" id="resetAccessibility" type="button">Reset settings</button>
+</section>
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I’m Not Sure What Happened | TVO Kids</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="kids-page tween-motion">
+
+<header class="site-header">
+  <a href="kids.html" aria-label="TVO Kids home">
+    <img class="logo" src="assets/logos/tvokids.png" alt="TVO Kids">
+  </a>
+  <div class="header-actions">
+    <a class="home-link" href="index.html" aria-label="Website home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11.5 12 3l9 8.5"></path>
+        <path d="M5.5 10.5V21h13V10.5"></path>
+        <path d="M9.5 21v-6h5v6"></path>
+      </svg>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Kids menu">
+  <a href="kids.html">What happened online?</a>
+  <a href="mean-messages.html">Mean messages</a>
+  <a href="posted-about-me.html">A post about me</a>
+  <a href="saw-bullying.html">I saw bullying</a>
+  <a href="not-sure.html">I’m not sure</a>
+  <a href="kids-help.html">Get help</a>
+  <a href="parents.html">Parents and guardians</a>
+</nav>
+
+
+<main class="tween-stage">
+  <div class="floating-shape shape-one" aria-hidden="true"></div>
+  <div class="floating-shape shape-two" aria-hidden="true"></div>
+  <div class="page-shell">
+    <a class="back-link" href="kids.html">← Back to choices</a>
+    <section class="quiz reveal-on-load" data-quiz>
+      <h1>I’m not sure what happened</h1>
+      <p>Answer three questions. There are no wrong answers.</p>
+
+      <article class="quiz-question">
+        <h3>Did someone keep sending you mean messages?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-question="q1" data-value="yes" type="button">Yes</button>
+          <button class="quiz-option" data-question="q1" data-value="no" type="button">No</button>
+        </div>
+      </article>
+
+      <article class="quiz-question">
+        <h3>Did someone post something that hurt or embarrassed you?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-question="q2" data-value="yes" type="button">Yes</button>
+          <button class="quiz-option" data-question="q2" data-value="no" type="button">No</button>
+        </div>
+      </article>
+
+      <article class="quiz-question">
+        <h3>Does it make you feel scared, sad, or worried?</h3>
+        <div class="quiz-options">
+          <button class="quiz-option" data-question="q3" data-value="yes" type="button">Yes</button>
+          <button class="quiz-option" data-question="q3" data-value="no" type="button">No</button>
+        </div>
+      </article>
+
+      <section class="quiz-result" id="quizResult" aria-live="polite">
+        <h2 id="quizResultTitle"></h2>
+        <p id="quizResultText"></p>
+        <a class="primary-button" href="mean-messages.html">What should I do?</a>
+      </section>
+
+      <div class="help-row">
+        <a class="primary-button" href="kids-help.html">I Need Help</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+
+<footer class="site-footer">
+  <img src="assets/logos/tvo-footer.png" alt="TVO. Never stop learning.">
+  <p>External support links open official Canadian resources.</p>
+</footer>
+
+<button class="accessibility-button" id="accessibilityButton" type="button" aria-label="Open accessibility settings" aria-expanded="false" aria-controls="accessibilityPanel">Aa</button>
+<section class="accessibility-panel" id="accessibilityPanel" aria-label="Accessibility settings" hidden>
+  <div class="accessibility-panel__header">
+    <h2>Accessibility</h2>
+    <button class="accessibility-close" id="accessibilityClose" type="button" aria-label="Close accessibility settings">×</button>
+  </div>
+  <div class="accessibility-control">
+    <span>Text size</span>
+    <div class="text-size-controls" role="group" aria-label="Text size">
+      <button type="button" data-text-size="small">A−</button>
+      <button type="button" data-text-size="normal">A</button>
+      <button type="button" data-text-size="large">A+</button>
+    </div>
+  </div>
+  <label class="toggle-control">
+    <span>High contrast</span>
+    <input id="contrastToggle" type="checkbox">
+  </label>
+  <label class="toggle-control">
+    <span>Reduce motion</span>
+    <input id="motionToggle" type="checkbox">
+  </label>
+  <button class="reset-accessibility" id="resetAccessibility" type="button">Reset settings</button>
+</section>
+<script src="js/script.js"></script>
+
+</body>
+</html>
