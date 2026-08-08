@@ -44,20 +44,29 @@
   <div class="page-shell">
     <section class="feeling-section">
       <h1>What happened online?</h1>
+
+
+      <!--version1.2-->
       <div class="feelings" aria-label="Choose how you feel">
+
         <button class="feeling-button" data-feeling="okay" type="button">
-          <span class="face"><span class="face-mouth"></span></span>
+          <span class="feeling-icon icon-okay" aria-hidden="true"></span>
           <span class="feeling-label">I’m okay</span>
         </button>
+
         <button class="feeling-button" data-feeling="unsure" type="button">
-          <span class="face neutral"><span class="face-mouth"></span></span>
+          <span class="feeling-icon icon-unsure" aria-hidden="true"></span>
           <span class="feeling-label">I’m not sure</span>
         </button>
+ 
         <button class="feeling-button" data-feeling="help" type="button">
-          <span class="face sad"><span class="face-mouth"></span></span>
+          <span class="feeling-icon icon-help" aria-hidden="true"></span>
           <span class="feeling-label">I’m upset</span>
         </button>
+
       </div>
+
+
       <p class="feeling-output" id="feelingOutput">Choose how you feel.</p>
     </section>
 
@@ -88,6 +97,14 @@
 <footer class="site-footer">
   <img src="assets/logos/tvo-footer.png" alt="TVO. Never stop learning.">
   <p>External support links open official Canadian resources.</p>
+
+
+  <!--version1.2-->
+  <p>
+    <a href="references.html">References</a>
+  </p>
+
+
 </footer>
 
 <button class="accessibility-button" id="accessibilityButton" type="button" aria-label="Open accessibility settings" aria-expanded="false" aria-controls="accessibilityPanel">Aa</button>

@@ -329,71 +329,121 @@ p {
   cursor: pointer;
 }
 
-.face {
+
+/*version1.2*/
+/*Kids Feeling Icons*/
+.feeling-icon {
+  display: block;
   width: 100px;
   height: 100px;
   margin: 0 auto;
-  position: relative;
-  border-radius: 50%;
-  background: var(--grey-200);
-  transition: transform 0.2s ease, background 0.2s ease;
+
+  background-color: var(--grey-200);
+
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
 }
 
-.face::before,
-.face::after {
-  content: "";
-  position: absolute;
-  top: 28px;
-  width: 15px;
-  height: 22px;
-  border-radius: 50%;
-  background: white;
+/* Each SVG */
+.icon-okay {
+  mask-image: url("../assets/images/feeling-okay.svg");
+  -webkit-mask-image: url("../assets/images/feeling-okay.svg");
 }
 
-.face::before {
-  left: 25px;
+.icon-unsure {
+  mask-image: url("../assets/images/feeling-unsure.svg");
+  -webkit-mask-image: url("../assets/images/feeling-unsure.svg");
 }
 
-.face::after {
-  right: 25px;
+.icon-help {
+  mask-image: url("../assets/images/feeling-upset.svg");
+  -webkit-mask-image: url("../assets/images/feeling-upset.svg");
 }
 
-.face-mouth {
-  position: absolute;
-  left: 24px;
-  right: 24px;
-  bottom: 23px;
-  height: 24px;
-  border-bottom: 7px solid white;
-  border-radius: 0 0 60px 60px;
+/* Hover */
+.feeling-button:hover .feeling-icon {
+  transform: translateY(-4px);
 }
 
-.face.neutral .face-mouth {
-  bottom: 31px;
-  height: 0;
-  border-bottom: 7px solid white;
-  border-radius: 0;
-}
-
-.face.sad .face-mouth {
-  bottom: 15px;
-  border-top: 7px solid white;
-  border-bottom: 0;
-  border-radius: 60px 60px 0 0;
-}
-
-.feeling-button.selected .face {
+/* Selected colours */
+.feeling-button[data-feeling="okay"].selected .feeling-icon {
+  background-color: var(--kids-green);
   transform: scale(1.08);
-  background: var(--kids-green);
 }
 
-.feeling-button[data-feeling="unsure"].selected .face {
-  background: var(--kids-yellow);
+.feeling-button[data-feeling="unsure"].selected .feeling-icon {
+  background-color: var(--kids-blue);
+  transform: scale(1.08);
 }
 
-.feeling-button[data-feeling="help"].selected .face {
-  background: var(--kids-orange);
+.feeling-button[data-feeling="help"].selected .feeling-icon {
+  background-color: var(--kids-orange);
+  transform: scale(1.08);
 }
+
+/* Label */
+.feeling-label {
+  display: block;
+  margin-top: 12px;
+  font-size: calc(15px * var(--text-scale));
+  color: var(--grey-700);
+  transition: color 0.25s ease;
+}
+
+/* Selected label colours */
+.feeling-button[data-feeling="okay"].selected .feeling-label {
+  color: var(--kids-green);
+}
+
+.feeling-button[data-feeling="unsure"].selected .feeling-label {
+  color: var(--kids-blue);
+}
+
+.feeling-button[data-feeling="help"].selected .feeling-label {
+  color: var(--kids-orange);
+}
+
+/* Selected feeling text colours */
+.feeling-button[data-feeling="okay"].selected .feeling-label {
+  color: var(--kids-green) !important;
+}
+
+.feeling-button[data-feeling="unsure"].selected .feeling-label {
+  color: var(--kids-blue) !important;
+}
+
+.feeling-button[data-feeling="help"].selected .feeling-label {
+  color: var(--kids-orange) !important;
+}
+
+.feeling-section:has(
+  .feeling-button[data-feeling="okay"].selected
+) .feeling-output {
+  color: var(--kids-green) !important;
+}
+
+.feeling-section:has(
+  .feeling-button[data-feeling="unsure"].selected
+) .feeling-output {
+  color: var(--kids-blue) !important;
+}
+
+.feeling-section:has(
+  .feeling-button[data-feeling="help"].selected
+) .feeling-output {
+  color: var(--kids-orange) !important;
+}
+
+
 
 .feeling-label {
   display: block;
